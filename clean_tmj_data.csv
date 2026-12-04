@@ -1,0 +1,201 @@
+Patient_ID,Date,Age,Gender,Education,Pain_and_tenderness_in_jaw_muscles,Difficulty_in_jaw_movements,Clicking_or_popping_sounds_during_moving_jaw,Frequent_number_of_sounds,Has_the_sound_become_more_pronounced?,Pain_and_locking_of_jaw_during_a_yawn,Pain_while_biting_and_chewing,Pain_affecting_sleep,Experienced_recurrent_head_or_neckaches,Ringing_sounds_in_ears,Jaw_pain_as_a_consequence_of_temperature_changes,Jaw_pain_after_consuming_cold_food_or_beverages,Any_consumption_of_painkillers?,Consulted_to_a_doctor,Difficulty_in_Swallowing,Pain_Disorder,Clenching_Habit
+80690,06-03-2023,23,0,Graduation,Rarely,Rarely,Sometimes,Never,Never,Sometimes,Never,Never,Never,Never,Never,Never,Never,Never,Never,All of the Three,0
+87457,06-03-2023,19,0,Graduation,Sometimes,Sometimes,Always,Always,Always,Sometimes,Rarely,Often,Rarely,Never,Rarely,Rarely,Rarely,Never,Never,All of the Three,0
+51335,06-03-2023,34,0,Graduation,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Never,Arthralgia,0
+10755,06-03-2023,34,0,Graduation,Never,Never,Never,Never,Never,Rarely,Never,Never,Never,Never,Never,Never,Never,Never,Never,All of the Three,0
+37598,06-03-2023,42,0,Post Graduation,Rarely,Never,Never,Never,Never,Sometimes,Sometimes,Sometimes,Often,Often,Often,Sometimes,Sometimes,Never,Never,All of the Three,1
+75872,06-03-2023,31,0,Graduation,Never,Never,Rarely,Rarely,Never,Never,Never,Never,Often,Often,Never,Never,Never,Never,Never,All of the Three,1
+48705,06-03-2023,30,0,Graduation,Rarely,Sometimes,Sometimes,Rarely,Never,Sometimes,Never,Never,Rarely,Never,Never,Rarely,Never,Never,Never,All of the Three,0
+19580,06-03-2023,25,0,Graduation,Sometimes,Rarely,Rarely,Sometimes,Rarely,Sometimes,Rarely,Sometimes,Often,Often,Rarely,Sometimes,Sometimes,Sometimes,Never,All of the Three,0
+57687,06-03-2023,27,0,Post Graduation,Never,Never,Rarely,Rarely,Rarely,Never,Never,Never,Often,Never,Never,Never,Never,Rarely,Never,Arthralgia,1
+18656,06-03-2023,34,0,Graduation,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Often,Often,Sometimes,Sometimes,Sometimes,Sometimes,Never,No pain,1
+70104,06-03-2023,15,1,Graduation,Rarely,Never,Sometimes,Rarely,Never,Sometimes,Never,Never,Rarely,Never,Never,Never,Never,Sometimes,Often,Arthralgia,0
+82448,06-03-2023,17,0,Graduation,Never,Never,Sometimes,Rarely,Rarely,Never,Never,Never,Rarely,Never,Never,Never,Never,Never,Never,All of the Three,1
+57063,06-03-2023,21,1,Graduation,Never,Never,Rarely,Sometimes,Never,Never,Never,Never,Never,Rarely,Never,Never,Never,Never,Never,All of the Three,1
+67402,06-03-2023,45,0,Graduation,Rarely,Rarely,Sometimes,Sometimes,Sometimes,Never,Never,Sometimes,Sometimes,Sometimes,Never,Sometimes,Rarely,Rarely,Never,All of the Three,0
+30062,06-03-2023,28,0,Post Graduation,Never,Never,Never,Never,Never,Never,Sometimes,Rarely,Often,Sometimes,Rarely,Sometimes,Sometimes,Never,Never,Myalgia,0
+50890,06-03-2023,39,1,Graduation,Rarely,Rarely,Sometimes,Sometimes,Sometimes,Rarely,Never,Never,Rarely,Rarely,Rarely,Sometimes,Rarely,Sometimes,Never,All of the Three,1
+64544,06-03-2023,22,0,Graduation,Rarely,Never,Never,Never,Rarely,Never,Rarely,Rarely,Never,Rarely,Never,Rarely,Never,Never,Never,All of the Three,1
+27638,06-03-2023,59,0,Graduation,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Never,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,All of the Three,0
+82437,06-03-2023,27,1,Graduation,Rarely,Rarely,Rarely,Rarely,Sometimes,Sometimes,Never,Sometimes,Rarely,Sometimes,Sometimes,Sometimes,Never,Never,Rarely,All of the Three,0
+49318,06-03-2023,26,0,Graduation,Rarely,Never,Never,Never,Rarely,Never,Rarely,Rarely,Rarely,Never,Rarely,Sometimes,Never,Never,Never,Arthralgia,1
+31065,06-03-2023,19,0,Graduation,Never,Rarely,Rarely,Rarely,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Myalgia,0
+31141,06-03-2023,36,0,Graduation,Never,Never,Rarely,Rarely,Never,Sometimes,Never,Never,Never,Never,Never,Never,Never,Never,Never,All of the Three,1
+35107,06-03-2023,23,1,Graduation,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Never,All of the Three,0
+24068,06-03-2023,26,0,Post Graduation,Sometimes,Rarely,Rarely,Rarely,Rarely,Never,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Never,No pain,1
+76033,06-03-2023,30,0,Graduation,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Never,All of the Three,1
+83008,06-03-2023,22,1,Graduation,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Always,Sometimes,All of the Three,1
+22937,06-03-2023,52,1,Graduation,Rarely,Rarely,Rarely,Sometimes,Rarely,Sometimes,Sometimes,Never,Rarely,Sometimes,Never,Sometimes,Rarely,Sometimes,Rarely,Myalgia,1
+93295,06-03-2023,42,0,Graduation,Often,Always,Always,Often,Often,Always,Always,Often,Often,Often,Often,Always,Always,Always,Never,Arthralgia,1
+94498,06-03-2023,18,0,Internship,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,All of the Three,1
+47550,06-03-2023,16,1,Graduation,Sometimes,Rarely,Rarely,Rarely,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,No pain,0
+22457,06-03-2023,16,1,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,All of the Three,0
+19092,06-03-2023,26,1,Graduation,Never,Never,Rarely,Rarely,Never,Never,Rarely,Never,Often,Never,Never,Never,Never,Never,Never,All of the Three,1
+80443,06-03-2023,37,1,Graduation,Never,Rarely,Sometimes,Rarely,Never,Rarely,Never,Never,Never,Never,Never,Never,Never,Never,Always,All of the Three,0
+41650,06-03-2023,35,1,Graduation,Rarely,Rarely,Never,Rarely,Never,Sometimes,Sometimes,Never,Sometimes,Sometimes,Rarely,Sometimes,Never,Sometimes,Rarely,Arthralgia,1
+59072,06-03-2023,27,0,Graduation,Rarely,Never,Never,Never,Often,Never,Never,Never,Rarely,Rarely,Rarely,Never,Never,Never,Never,All of the Three,1
+27414,06-03-2023,38,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,Never,Never,Never,All of the Three,1
+79612,06-03-2023,23,0,Graduation,Never,Never,Rarely,Sometimes,Never,Rarely,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,All of the Three,1
+19371,06-03-2023,41,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,Rarely,Never,Rarely,All of the Three,0
+31338,06-03-2023,22,1,Graduation,Never,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Often,All of the Three,1
+81504,06-03-2023,20,0,Internship,Sometimes,Sometimes,Always,Often,Never,Never,Never,Never,Always,Rarely,Never,Never,Never,Never,Never,All of the Three,1
+47427,06-03-2023,28,1,Graduation,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Never,All of the Three,1
+81047,06-03-2023,29,0,Graduation,Rarely,Never,Never,Never,Never,Rarely,Never,Never,Sometimes,Rarely,Never,Never,Never,Never,Never,All of the Three,1
+93914,06-03-2023,56,0,Graduation,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Often,Sometimes,Sometimes,Rarely,Rarely,Sometimes,Sometimes,Rarely,Sometimes,Never,All of the Three,0
+92661,06-03-2023,58,1,Graduation,Rarely,Rarely,Rarely,Rarely,Never,Never,Never,Never,Rarely,Rarely,Never,Sometimes,Never,Rarely,Never,All of the Three,0
+20189,06-03-2023,37,1,Graduation,Never,Never,Rarely,Rarely,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Always,All of the Three,1
+65776,06-03-2023,19,0,Graduation,Sometimes,Never,Never,Never,Never,Sometimes,Never,Never,Sometimes,Sometimes,Never,Sometimes,Never,Never,Never,All of the Three,0
+22711,06-03-2023,22,1,Graduation,Always,Always,Sometimes,Rarely,Always,Often,Always,Always,Often,Often,Always,Always,Always,Always,Never,All of the Three,1
+25367,06-03-2023,22,0,Graduation,Sometimes,Sometimes,Often,Sometimes,Rarely,Sometimes,Rarely,Never,Often,Sometimes,Never,Sometimes,Rarely,Never,Never,Arthralgia,1
+45681,06-03-2023,21,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Arthralgia,0
+44159,06-03-2023,39,0,Graduation,Sometimes,Rarely,Rarely,Sometimes,Never,Sometimes,Rarely,Sometimes,Often,Rarely,Sometimes,Sometimes,Rarely,Never,Never,All of the Three,0
+16057,06-03-2023,25,0,Graduation,Sometimes,Often,Sometimes,Sometimes,Rarely,Sometimes,Sometimes,Sometimes,Often,Rarely,Rarely,Rarely,Rarely,Never,Rarely,All of the Three,0
+22211,06-03-2023,42,0,Graduation,Sometimes,Never,Never,Never,Never,Rarely,Never,Rarely,Often,Rarely,Rarely,Sometimes,Never,Never,Never,All of the Three,0
+35528,06-03-2023,24,1,Graduation,Never,Never,Never,Always,Sometimes,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,All of the Three,0
+86713,06-03-2023,34,1,Graduation,Often,Often,Rarely,Never,Never,Rarely,Sometimes,Sometimes,Sometimes,Rarely,Rarely,Never,Rarely,Rarely,Never,All of the Three,0
+98299,06-03-2023,39,1,Graduation,Rarely,Never,Never,Never,Never,Rarely,Never,Never,Rarely,Rarely,Never,Sometimes,Sometimes,Often,Rarely,Myalgia,0
+69724,06-03-2023,37,0,Graduation,Rarely,Rarely,Sometimes,Sometimes,Sometimes,Sometimes,Rarely,Rarely,Rarely,Sometimes,Sometimes,Sometimes,Rarely,Rarely,Never,Myalgia,1
+62357,06-03-2023,29,1,Graduation,Rarely,Rarely,Never,Rarely,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,All of the Three,0
+98071,06-03-2023,60,0,Graduation,Rarely,Sometimes,Never,Never,Never,Never,Sometimes,Sometimes,Sometimes,Sometimes,Rarely,Sometimes,Rarely,Rarely,Never,All of the Three,0
+65356,06-03-2023,31,0,Graduation,Rarely,Rarely,Never,Never,Never,Never,Rarely,Never,Never,Never,Never,Rarely,Never,Never,Rarely,All of the Three,0
+24920,06-03-2023,46,0,Graduation,Sometimes,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,All of the Three,1
+54551,06-03-2023,24,1,Graduation,Rarely,Never,Rarely,Never,Never,Never,Never,Never,Never,Rarely,Never,Never,Never,Never,Never,All of the Three,1
+96910,06-03-2023,22,1,Graduation,Always,Always,Always,Often,Often,Sometimes,Always,Always,Sometimes,Often,Always,Rarely,Always,Often,Never,All of the Three,0
+10670,06-03-2023,29,0,Graduation,Sometimes,Sometimes,Often,Often,Rarely,Sometimes,Sometimes,Never,Sometimes,Sometimes,Never,Rarely,Never,Never,Never,Myalgia,0
+19293,06-03-2023,27,1,Graduation,Rarely,Rarely,Always,Always,Sometimes,Rarely,Rarely,Never,Never,Never,Never,Never,Never,Never,Never,All of the Three,0
+12869,06-03-2023,47,1,Graduation,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Never,Never,Never,Never,Never,Never,Never,Never,Never,All of the Three,1
+18464,06-03-2023,29,1,Post Graduation,Sometimes,Rarely,Sometimes,Rarely,Sometimes,Often,Never,Never,Rarely,Never,Never,Never,Never,Sometimes,Never,All of the Three,1
+65064,06-03-2023,23,1,Internship,Often,Often,Often,Rarely,Always,Always,Always,Always,Always,Always,Always,Always,Never,Never,Never,All of the Three,1
+75886,06-03-2023,26,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,Never,Never,Never,Never,Never,All of the Three,0
+22146,06-03-2023,23,1,Graduation,Rarely,Never,Never,Never,Never,Never,Never,Never,Rarely,Rarely,Never,Never,Never,Never,Never,Myalgia,0
+87276,06-03-2023,19,1,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,All of the Three,0
+30024,06-03-2023,20,0,Graduation,Rarely,Never,Never,Never,Never,Never,Never,Never,Sometimes,Never,Never,Rarely,Never,Never,Never,Myalgia,1
+15864,06-03-2023,18,1,Graduation,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Rarely,Rarely,Sometimes,Rarely,Sometimes,Rarely,Sometimes,Rarely,Sometimes,Never,All of the Three,0
+97450,06-03-2023,34,0,Post Graduation,Sometimes,Sometimes,Often,Sometimes,Never,Rarely,Rarely,Never,Rarely,Sometimes,Never,Often,Never,Never,Never,All of the Three,0
+90226,06-03-2023,16,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Often,All of the Three,0
+26481,06-03-2023,33,0,Graduation,Sometimes,Always,Often,Sometimes,Often,Often,Sometimes,Sometimes,Often,Always,Rarely,Never,Sometimes,Never,Always,Myalgia,1
+83758,06-03-2023,26,0,Graduation,Sometimes,Sometimes,Often,Often,Never,Sometimes,Sometimes,Rarely,Often,Sometimes,Often,Sometimes,Often,Never,Never,All of the Three,0
+54081,06-03-2023,34,0,Post Graduation,Never,Never,Rarely,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Sometimes,Myalgia,0
+94988,06-03-2023,24,0,Graduation,Never,Never,Never,Rarely,Rarely,Never,Sometimes,Never,Never,Never,Never,Sometimes,Never,Never,Never,Myalgia,1
+79148,06-03-2023,22,1,Graduation,Never,Sometimes,Sometimes,Rarely,Rarely,Sometimes,Rarely,Sometimes,Rarely,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Never,All of the Three,0
+43023,06-03-2023,42,0,Graduation,Sometimes,Sometimes,Rarely,Rarely,Sometimes,Rarely,Rarely,Rarely,Sometimes,Sometimes,Rarely,Sometimes,Sometimes,Sometimes,Sometimes,All of the Three,0
+78111,06-03-2023,57,1,Graduation,Never,Rarely,Sometimes,Rarely,Rarely,Never,Rarely,Sometimes,Never,Rarely,Never,Rarely,Never,Never,Rarely,All of the Three,0
+13588,06-03-2023,16,0,Graduation,Never,Never,Rarely,Rarely,Rarely,Rarely,Never,Never,Never,Never,Never,Never,Never,Never,Often,All of the Three,0
+61806,06-03-2023,22,0,Graduation,Sometimes,Often,Sometimes,Sometimes,Sometimes,Never,Never,Never,Sometimes,Never,Never,Never,Never,Rarely,Always,All of the Three,0
+81885,06-03-2023,22,1,Graduation,Often,Often,Often,Often,Often,Never,Often,Sometimes,Always,Never,Sometimes,Often,Never,Never,Sometimes,All of the Three,0
+77134,06-03-2023,17,1,Graduation,Rarely,Rarely,Sometimes,Sometimes,Rarely,Sometimes,Rarely,Sometimes,Sometimes,Rarely,Sometimes,Sometimes,Rarely,Sometimes,Never,All of the Three,0
+97913,06-03-2023,16,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Myalgia,0
+71032,06-03-2023,16,0,Graduation,Rarely,Never,Never,Never,Never,Never,Rarely,Never,Sometimes,Sometimes,Never,Sometimes,Never,Never,Often,All of the Three,0
+37232,06-03-2023,21,1,Graduation,Never,Rarely,Often,Rarely,Rarely,Never,Always,Always,Sometimes,Always,Sometimes,Never,Often,Rarely,Often,All of the Three,1
+22048,06-03-2023,38,1,Graduation,Never,Sometimes,Rarely,Always,Rarely,Sometimes,Always,Sometimes,Sometimes,Sometimes,Often,Rarely,Sometimes,Never,Sometimes,Myalgia,0
+48582,06-03-2023,34,0,Graduation,Rarely,Never,Always,Always,Sometimes,Never,Never,Never,Always,Always,Never,Never,Never,Never,Rarely,All of the Three,0
+77443,06-03-2023,24,0,Graduation,Sometimes,Rarely,Sometimes,Sometimes,Sometimes,Rarely,Often,Rarely,Rarely,Sometimes,Never,Rarely,Sometimes,Sometimes,Sometimes,All of the Three,0
+52849,06-03-2023,51,0,Graduation,Rarely,Rarely,Never,Never,Never,Rarely,Sometimes,Never,Often,Often,Rarely,Rarely,Never,Never,Often,All of the Three,0
+96818,06-03-2023,35,0,Graduation,Sometimes,Often,Often,Sometimes,Rarely,Sometimes,Rarely,Never,Rarely,Rarely,Sometimes,Sometimes,Rarely,Rarely,Rarely,All of the Three,1
+60379,06-03-2023,34,0,Graduation,Never,Never,Never,Rarely,Never,Rarely,Never,Never,Never,Never,Rarely,Never,Never,Never,Never,All of the Three,1
+67344,06-03-2023,36,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,All of the Three,1
+28529,06-03-2023,18,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Always,All of the Three,1
+85170,06-03-2023,32,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Sometimes,All of the Three,1
+46189,06-03-2023,38,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,Myalgia,0
+49883,06-03-2023,23,1,Internship,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Often,Myalgia,1
+88059,06-03-2023,48,0,Graduation,Sometimes,Often,Sometimes,Often,Rarely,Sometimes,Sometimes,Rarely,Often,Rarely,Sometimes,Often,Rarely,Rarely,Never,All of the Three,1
+62826,06-03-2023,69,0,Post Graduation,Never,Never,Sometimes,Rarely,Never,Rarely,Rarely,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Always,All of the Three,0
+31376,06-03-2023,26,0,Post Graduation,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Sometimes,All of the Three,1
+54183,06-03-2023,37,0,Graduation,Sometimes,Sometimes,Often,Often,Rarely,Rarely,Rarely,Sometimes,Often,Sometimes,Often,Often,Never,Never,Never,All of the Three,0
+99429,06-03-2023,62,0,Graduation,Often,Sometimes,Rarely,Rarely,Rarely,Rarely,Rarely,Never,Rarely,Rarely,Never,Never,Never,Never,Never,Myalgia,1
+99303,06-03-2023,36,0,Post Graduation,Rarely,Never,Never,Never,Never,Rarely,Never,Never,Never,Never,Never,Never,Never,Never,Often,All of the Three,1
+56626,06-03-2023,16,0,Post Graduation,Never,Never,Never,Never,Never,Never,Rarely,Never,Sometimes,Sometimes,Never,Never,Never,Never,Never,All of the Three,1
+11354,06-03-2023,25,0,Graduation,Rarely,Sometimes,Sometimes,Sometimes,Rarely,Sometimes,Sometimes,Never,Often,Often,Never,Never,Never,Never,Always,All of the Three,1
+37944,06-03-2023,45,1,Internship,Often,Often,Sometimes,Sometimes,Sometimes,Sometimes,Often,Sometimes,Often,Sometimes,Sometimes,Often,Sometimes,Sometimes,Always,All of the Three,1
+81141,06-03-2023,38,0,Internship,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Sometimes,Sometimes,Often,Sometimes,Rarely,Often,Never,Never,Always,Myalgia,1
+27753,06-03-2023,64,0,Graduation,Never,Sometimes,Never,Sometimes,Sometimes,Never,Sometimes,Never,Sometimes,Never,Never,Sometimes,Never,Sometimes,Often,All of the Three,0
+39931,06-03-2023,30,0,Graduation,Rarely,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,All of the Three,0
+36575,06-03-2023,23,0,Graduation,Sometimes,Sometimes,Never,Never,Never,Never,Sometimes,Often,Often,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Never,All of the Three,0
+51702,06-03-2023,20,0,Post Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,Myalgia,0
+50511,06-03-2023,27,0,Post Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Always,All of the Three,1
+69580,06-03-2023,32,1,Graduation,Sometimes,Never,Never,Never,Sometimes,Never,Never,Sometimes,Never,Sometimes,Never,Never,Never,Never,Always,Myalgia,0
+26587,06-03-2023,17,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,Myalgia,0
+69247,06-03-2023,59,0,Graduation,Sometimes,Never,Rarely,Rarely,Never,Never,Sometimes,Never,Rarely,Never,Sometimes,Never,Never,Never,Never,Myalgia,0
+37124,06-03-2023,44,0,Graduation,Sometimes,Sometimes,Often,Often,Sometimes,Sometimes,Never,Rarely,Sometimes,Sometimes,Never,Sometimes,Sometimes,Sometimes,Always,All of the Three,1
+83207,06-03-2023,16,1,Graduation,Rarely,Rarely,Never,Never,Never,Rarely,Never,Never,Never,Never,Never,Rarely,Never,Never,Rarely,Myalgia,1
+74892,06-03-2023,23,0,Graduation,Rarely,Never,Rarely,Sometimes,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,Arthralgia,1
+44388,06-03-2023,52,1,Graduation,Never,Never,Sometimes,Sometimes,Rarely,Rarely,Rarely,Rarely,Sometimes,Never,Rarely,Often,Never,Never,Often,No pain,1
+30005,06-03-2023,35,0,Post Graduation,Rarely,Sometimes,Always,Always,Often,Never,Never,Never,Never,Rarely,Never,Never,Never,Never,Rarely,Myalgia,0
+14945,06-03-2023,70,1,Internship,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,Rarely,Arthralgia,0
+95518,07-03-2023,58,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Sometimes,Never,Never,Never,Never,Never,Rarely,All of the Three,0
+31982,07-03-2023,57,0,Post Graduation,Often,Often,Always,Often,Sometimes,Sometimes,Sometimes,Sometimes,Never,Always,Sometimes,Always,Sometimes,Sometimes,Sometimes,No pain,1
+86385,07-03-2023,59,1,Graduation,Often,Rarely,Rarely,Rarely,Rarely,Rarely,Never,Never,Often,Sometimes,Rarely,Never,Never,Never,Sometimes,No pain,1
+20887,07-03-2023,58,0,Graduation,Sometimes,Sometimes,Sometimes,Always,Rarely,Rarely,Sometimes,Often,Sometimes,Always,Sometimes,Always,Often,Rarely,Rarely,Myalgia,0
+71638,07-03-2023,56,0,Post Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,All of the Three,1
+44186,07-03-2023,46,1,Graduation,Rarely,Never,Sometimes,Never,Never,Never,Rarely,Never,Never,Sometimes,Rarely,Often,Never,Never,Never,All of the Three,1
+87919,07-03-2023,69,1,Graduation,Never,Rarely,Rarely,Never,Never,Rarely,Rarely,Never,Never,Rarely,Rarely,Never,Never,Never,Always,No pain,1
+25214,07-03-2023,47,0,Graduation,Sometimes,Sometimes,Sometimes,Sometimes,Never,Never,Never,Rarely,Rarely,Sometimes,Sometimes,Rarely,Rarely,Rarely,Always,Myalgia,1
+98699,07-03-2023,60,1,Post Graduation,Never,Never,Rarely,Rarely,Never,Never,Never,Never,Rarely,Never,Never,Never,Never,Never,Sometimes,Myalgia,1
+72116,07-03-2023,38,1,Graduation,Rarely,Never,Never,Never,Never,Never,Never,Never,Rarely,Rarely,Never,Rarely,Never,Never,Often,All of the Three,0
+92443,07-03-2023,53,0,Graduation,Never,Never,Rarely,Rarely,Never,Never,Never,Never,Often,Often,Never,Never,Never,Never,Always,Myalgia,0
+15955,07-03-2023,65,1,Graduation,Rarely,Sometimes,Often,Rarely,Often,Often,Always,Always,Never,Rarely,Often,Often,Always,Always,Never,No pain,0
+49533,07-03-2023,52,0,Post Graduation,Never,Never,Rarely,Rarely,Never,Never,Never,Never,Often,Never,Never,Never,Never,Never,Rarely,Arthralgia,1
+72543,07-03-2023,39,0,Graduation,Rarely,Rarely,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,No pain,1
+22708,07-03-2023,45,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Sometimes,Sometimes,Never,Sometimes,Never,Myalgia,1
+56489,07-03-2023,30,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Sometimes,Never,Never,Rarely,Never,Never,Never,No pain,1
+93467,13-03-2023,75,1,Graduation,Sometimes,Sometimes,Sometimes,Rarely,Never,Sometimes,Sometimes,Never,Sometimes,Sometimes,Sometimes,Sometimes,Never,Rarely,Often,Myalgia,1
+62897,13-03-2023,48,1,Post Graduation,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Always,Arthralgia,0
+95328,13-03-2023,41,0,Post Graduation,Rarely,Never,Rarely,Rarely,Never,Never,Rarely,Never,Sometimes,Rarely,Never,Never,Never,Never,Always,Myalgia,0
+51848,13-03-2023,59,1,Post Graduation,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Often,No pain,0
+75445,13-03-2023,57,1,Internship,Rarely,Never,Never,Never,Never,Rarely,Never,Never,Sometimes,Rarely,Never,Never,Never,Never,Always,All of the Three,1
+21361,13-03-2023,30,1,Post Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Myalgia,0
+68352,13-03-2023,41,1,Internship,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,All of the Three,1
+24784,13-03-2023,48,1,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,Arthralgia,0
+14282,13-03-2023,63,1,Graduation,Rarely,Sometimes,Rarely,Rarely,Never,Never,Sometimes,Never,Sometimes,Rarely,Never,Never,Never,Never,Often,All of the Three,1
+43560,13-03-2023,17,1,Graduation,Rarely,Never,Never,Never,Never,Rarely,Never,Never,Rarely,Rarely,Never,Never,Never,Never,Rarely,Myalgia,1
+52936,13-03-2023,44,1,Post Graduation,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Sometimes,Always,Arthralgia,0
+79300,13-03-2023,68,0,Graduation,Rarely,Rarely,Never,Never,Never,Never,Rarely,Sometimes,Sometimes,Sometimes,Never,Rarely,Rarely,Never,Always,Arthralgia,0
+72440,13-03-2023,73,0,Post Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Sometimes,Sometimes,Often,Myalgia,0
+87921,13-03-2023,30,0,Graduation,Never,Rarely,Never,Never,Never,Never,Often,Sometimes,Often,Sometimes,Never,Never,Never,Never,Sometimes,Myalgia,0
+75812,13-03-2023,59,0,Graduation,Never,Never,Rarely,Rarely,Never,Never,Never,Never,Often,Sometimes,Never,Never,Never,Never,Always,Myalgia,1
+16035,13-03-2023,54,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Sometimes,All of the Three,1
+23974,13-03-2023,32,0,Graduation,Sometimes,Never,Sometimes,Rarely,Never,Sometimes,Rarely,Always,Always,Always,Never,Never,Never,Never,Never,All of the Three,0
+33737,13-03-2023,56,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,Never,Never,Never,Never,Never,Never,No pain,0
+84507,13-03-2023,38,0,Internship,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,Arthralgia,1
+58796,13-03-2023,38,0,Graduation,Rarely,Sometimes,Rarely,Sometimes,Sometimes,Rarely,Sometimes,Sometimes,Rarely,Never,Rarely,Rarely,Never,Rarely,Always,Arthralgia,0
+44053,13-03-2023,51,1,Graduation,Rarely,Rarely,Sometimes,Sometimes,Rarely,Rarely,Rarely,Never,Never,Never,Rarely,Rarely,Never,Never,Often,Arthralgia,0
+36486,14-03-2023,18,1,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,Arthralgia,1
+77935,14-03-2023,23,1,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Sometimes,All of the Three,0
+74059,14-03-2023,48,1,Graduation,Never,Never,Sometimes,Rarely,Never,Never,Never,Never,Sometimes,Rarely,Never,Never,Never,Never,Rarely,All of the Three,1
+79262,14-03-2023,33,0,Graduation,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Sometimes,Sometimes,Often,Rarely,Rarely,Sometimes,Rarely,Never,Rarely,Arthralgia,0
+53666,14-03-2023,38,1,Post Graduation,Rarely,Rarely,Rarely,Rarely,Never,Rarely,Rarely,Rarely,Often,Rarely,Never,Rarely,Never,Never,Always,Myalgia,1
+56479,14-03-2023,28,1,Post Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Sometimes,No pain,1
+77021,14-03-2023,17,0,Graduation,Never,Never,Never,Sometimes,Never,Never,Never,Sometimes,Never,Never,Sometimes,Sometimes,Sometimes,Sometimes,Often,No pain,0
+43547,14-03-2023,65,1,Graduation,Rarely,Rarely,Never,Never,Never,Never,Rarely,Never,Rarely,Never,Never,Never,Never,Never,Always,Myalgia,0
+29267,14-03-2023,59,0,Graduation,Sometimes,Sometimes,Rarely,Rarely,Never,Never,Rarely,Never,Rarely,Sometimes,Rarely,Rarely,Never,Never,Never,All of the Three,1
+65830,15-03-2023,57,0,Graduation,Rarely,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,Never,Never,Rarely,All of the Three,1
+88623,26-03-2023,32,1,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Sometimes,Myalgia,1
+62504,26-03-2023,29,1,Graduation,Often,Sometimes,Sometimes,Sometimes,Rarely,Sometimes,Often,Sometimes,Rarely,Rarely,Often,Often,Sometimes,Never,Always,All of the Three,0
+40682,26-03-2023,25,0,Graduation,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Never,Often,Rarely,Often,Often,Sometimes,Never,Sometimes,Arthralgia,0
+13517,26-03-2023,44,1,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,Never,Rarely,Rarely,Rarely,Rarely,Rarely,All of the Three,0
+69633,26-03-2023,39,0,Graduation,Always,Always,Always,Often,Often,Often,Often,Always,Sometimes,Rarely,Always,Always,Often,Always,Never,Arthralgia,1
+71783,26-03-2023,19,0,Graduation,Sometimes,Sometimes,Rarely,Rarely,Rarely,Sometimes,Sometimes,Sometimes,Always,Sometimes,Always,Always,Rarely,Never,Sometimes,All of the Three,0
+73619,27-03-2023,54,0,Graduation,Rarely,Rarely,Never,Never,Never,Never,Never,Never,Sometimes,Never,Never,Rarely,Never,Never,Sometimes,Myalgia,0
+91451,27-03-2023,67,1,Graduation,Sometimes,Rarely,Rarely,Sometimes,Never,Never,Rarely,Never,Often,Rarely,Rarely,Sometimes,Never,Never,Rarely,Arthralgia,0
+64895,27-03-2023,47,0,Internship,Often,Often,Sometimes,Sometimes,Sometimes,Often,Often,Often,Often,Sometimes,Often,Often,Sometimes,Sometimes,Never,Arthralgia,1
+89903,27-03-2023,68,0,Graduation,Always,Always,Always,Often,Often,Often,Always,Often,Often,Often,Always,Always,Often,Always,Always,All of the Three,0
+89250,27-03-2023,69,0,Graduation,Often,Sometimes,Rarely,Rarely,Never,Rarely,Rarely,Rarely,Often,Sometimes,Sometimes,Sometimes,Rarely,Rarely,Often,No pain,0
+94057,27-03-2023,41,1,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Often,Myalgia,0
+87692,27-03-2023,44,1,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Always,No pain,0
+90789,17-04-2023,42,0,Internship,Never,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Never,Sometimes,Rarely,Never,Rarely,Rarely,Never,Never,No pain,1
+88485,18-04-2023,58,0,Graduation,Sometimes,Rarely,Never,Rarely,Rarely,Sometimes,Sometimes,Never,Often,Never,Rarely,Sometimes,Rarely,Never,Sometimes,Arthralgia,1
+39955,18-04-2023,50,0,Graduation,Rarely,Sometimes,Never,Never,Never,Rarely,Never,Never,Rarely,Never,Rarely,Rarely,Never,Never,Always,Myalgia,0
+22556,18-04-2023,17,0,Graduation,Sometimes,Sometimes,Rarely,Rarely,Rarely,Sometimes,Rarely,Rarely,Rarely,Sometimes,Sometimes,Sometimes,Rarely,Never,Always,No pain,0
+93944,18-04-2023,54,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Sometimes,Never,Rarely,Rarely,Never,Never,Never,Myalgia,1
+35622,18-04-2023,68,0,Post Graduation,Often,Often,Rarely,Rarely,Never,Rarely,Rarely,Never,Often,Rarely,Sometimes,Sometimes,Never,Never,Never,Arthralgia,0
+35307,18-04-2023,23,0,Post Graduation,Never,Never,Never,Rarely,Rarely,Never,Sometimes,Never,Always,Rarely,Sometimes,Never,Never,Never,Sometimes,Arthralgia,1
+79373,18-04-2023,32,0,Post Graduation,Sometimes,Sometimes,Rarely,Rarely,Never,Never,Rarely,Rarely,Sometimes,Never,Never,Rarely,Never,Never,Never,No pain,1
+80597,18-04-2023,33,0,Post Graduation,Often,Sometimes,Often,Sometimes,Rarely,Sometimes,Sometimes,Often,Often,Rarely,Often,Always,Sometimes,Never,Never,No pain,0
+22703,18-04-2023,63,0,Post Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Sometimes,Never,Rarely,Rarely,Never,Never,Rarely,Myalgia,0
+79671,18-04-2023,16,0,Post Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Sometimes,Myalgia,1
+90841,18-04-2023,21,0,Post Graduation,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Rarely,Never,Never,Never,Never,Never,Rarely,Never,Never,Arthralgia,0
+18306,18-04-2023,57,0,Graduation,Rarely,Rarely,Rarely,Never,Rarely,Rarely,Rarely,Rarely,Never,Never,Never,Never,Never,Never,Always,All of the Three,0
+19032,18-04-2023,30,0,Internship,Rarely,Rarely,Never,Never,Never,Rarely,Sometimes,Never,Sometimes,Never,Sometimes,Often,Rarely,Never,Rarely,Arthralgia,0
+72963,19-04-2023,68,0,Graduation,Rarely,Rarely,Rarely,Never,Never,Rarely,Sometimes,Never,Often,Never,Never,Never,Never,Never,Never,No pain,1
+39624,19-04-2023,23,0,Graduation,Sometimes,Rarely,Never,Never,Never,Sometimes,Rarely,Never,Sometimes,Never,Never,Never,Never,Never,Sometimes,Arthralgia,0
+93092,19-04-2023,17,0,Graduation,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Never,Rarely,Myalgia,0
